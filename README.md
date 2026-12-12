@@ -220,7 +220,7 @@ CNN dan Transfer Learning MobileNetV2. Universitas Multimedia Nusantara.
 ## 🙏 Acknowledgments
 
 - Big Data Lab, Information Systems Study Program, Universitas Multimedia Nusantara (UMN).
-- Dosen pengampu: [GANTI NAMA DOSEN].
+- Dosen pengampu: Monika Evelin Johan S.Kom., M.M.SI..
 
 ---
 
@@ -228,7 +228,7 @@ CNN dan Transfer Learning MobileNetV2. Universitas Multimedia Nusantara.
 
 Untuk pertanyaan atau masalah:
 - Buka *issue* di GitHub
-- Email ketua kelompok: [GANTI EMAIL KETUA]
+- Email ketua kelompok: amandaaeu30@gmail.com
 
 Anggota: Ajeng Purnama Putri Melani, Alexander Garren, Tasya Amanda, Kesya Nanda Khairina, Febrian Wiguna.
 
