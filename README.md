@@ -104,7 +104,7 @@ Dataset dikumpulkan sendiri oleh tim menggunakan kamera ponsel (nama berkas `IMG
 
 ### Download
 
-**Dataset:** [GANTI DENGAN LINK DATASET (Google Drive / Kaggle / Mendeley)]
+**Dataset:** https://drive.google.com/drive/folders/1rLOayfQTHyJwaVU4jdfPQEfeOGWoWu-x?usp=drive_link
 
 Susunan folder setelah diunduh:
 ```
@@ -187,7 +187,6 @@ Aplikasi web Gradio (`app.py`): pengguna mengunggah foto buah, aplikasi menerapk
 python app.py
 ```
 
-Demo: [GANTI DENGAN LINK HUGGING FACE SPACES]
 
 ---
 
